@@ -1,0 +1,30 @@
+name: subtrack
+description: "SubTrack — gestor de subscrições. TP1 / Milestone 1 de Computação Móvel (ISPGAYA 2026/2027)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # Persistência local (Milestone 1)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  # Gestão de estado simples com ChangeNotifier
+  provider: ^6.1.2
+  # Formatação de moeda e datas em pt_PT (versão definida pelo flutter_localizations)
+  intl: any
+  # Hash das palavras-passe (nunca são guardadas em texto simples)
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

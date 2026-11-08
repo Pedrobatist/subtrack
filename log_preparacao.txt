@@ -1,0 +1,120 @@
+==== SubTrack 08/11/2026 22:48:25,35 ==== 
+C:\flutter\bin\flutter
+C:\flutter\bin\flutter.bat
+==== flutter --version ==== 
+Flutter 3.47.9 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision c197ca5199 (10 days ago) • 2026-10-29 10:10:20 -0400
+Engine • hash 9e025265bef30b838c0c1b68cad19decf97048f2 (revision 89c39edfdf) (12 days ago) • 2026-10-27 19:51:20.000Z
+Tools • Dart 3.13.7 • DevTools 2.60.0
+==== flutter create ==== 
+Recreating project ....
+  .idea\libraries\Dart_SDK.xml (created)
+  .idea\libraries\KotlinJavaRuntime.xml (created)
+  .idea\modules.xml (created)
+  .idea\runConfigurations\main_dart.xml (created)
+  .idea\workspace.xml (created)
+  android\app\build.gradle.kts (created)
+  android\app\src\main\kotlin\pt\ispgaya\subtrack\MainActivity.kt (created)
+  android\build.gradle.kts (created)
+  android\subtrack_android.iml (created)
+  android\.gitignore (created)
+  android\app\src\debug\AndroidManifest.xml (created)
+  android\app\src\main\AndroidManifest.xml (created)
+  android\app\src\main\res\drawable\launch_background.xml (created)
+  android\app\src\main\res\drawable-v21\launch_background.xml (created)
+  android\app\src\main\res\mipmap-hdpi\ic_launcher.png (created)
+  android\app\src\main\res\mipmap-mdpi\ic_launcher.png (created)
+  android\app\src\main\res\mipmap-xhdpi\ic_launcher.png (created)
+  android\app\src\main\res\mipmap-xxhdpi\ic_launcher.png (created)
+  android\app\src\main\res\mipmap-xxxhdpi\ic_launcher.png (created)
+  android\app\src\main\res\values\styles.xml (created)
+  android\app\src\main\res\values-night\styles.xml (created)
+  android\app\src\profile\AndroidManifest.xml (created)
+  android\gradle\wrapper\gradle-wrapper.properties (created)
+  android\gradle.properties (created)
+  android\settings.gradle.kts (created)
+  subtrack.iml (created)
+  web\favicon.png (created)
+  web\icons\Icon-192.png (created)
+  web\icons\Icon-512.png (created)
+  web\icons\Icon-maskable-192.png (created)
+  web\icons\Icon-maskable-512.png (created)
+  web\index.html (created)
+  web\manifest.json (created)
+  windows\.gitignore (created)
+  windows\CMakeLists.txt (created)
+  windows\flutter\CMakeLists.txt (created)
+  windows\runner\CMakeLists.txt (created)
+  windows\runner\flutter_window.cpp (created)
+  windows\runner\flutter_window.h (created)
+  windows\runner\main.cpp (created)
+  windows\runner\resource.h (created)
+  windows\runner\resources\app_icon.ico (created)
+  windows\runner\runner.exe.manifest (created)
+  windows\runner\Runner.rc (created)
+  windows\runner\utils.cpp (created)
+  windows\runner\utils.h (created)
+  windows\runner\win32_window.cpp (created)
+  windows\runner\win32_window.h (created)
+Resolving dependencies...
+Downloading packages...
+Got dependencies.
+Upgrading analysis_options.yaml to exclude build and platform directories.
+Wrote 51 files.
+
+All done!
+You can find general documentation for Flutter at: https://docs.flutter.dev/
+Detailed API documentation is available at: https://api.flutter.dev/
+If you prefer video documentation, consider: https://www.youtube.com/c/flutterdev
+
+In order to run your application, type:
+
+  $ flutter run
+
+Your application code is in .\lib\main.dart.
+
+Newer than known valid Java version (26.0.2), gradle (9.3.1).
+ Treating as valid configuration.
+==== flutter pub get ==== 
+Resolving dependencies...
+Downloading packages...
+  code_assets 1.2.1 (2.2.0 available)
+  flutter_lints 4.0.0 (6.0.0 available)
+  hooks 2.0.2 (2.2.0 available)
+  lints 4.0.0 (6.1.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.18.3 (1.19.0 available)
+  objective_c 9.5.0 (9.6.3 available)
+  record_use 0.6.0 (1.1.1 available)
+  test_api 0.7.12 (0.7.15 available)
+  vector_math 2.4.0 (2.4.4 available)
+Got dependencies!
+10 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+==== flutter analyze ==== 
+Analyzing subtrack...                                           
+
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre. Try replacing the use of the deprecated member with the replacement - lib\screens\subscription_form_screen.dart:187:19 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre. Try replacing the use of the deprecated member with the replacement - lib\screens\subscription_form_screen.dart:197:19 - deprecated_member_use
+
+2 issues found. (ran in 22.5s)
+==== flutter test ==== 
+00:00 +0: loading C:/Users/pmbf2/Documents/subtrack/test/widget_test.dart
+00:00 +0: Validators email
+00:00 +1: Validators palavra-passe nova exige letras e números
+00:00 +2: Validators preço aceita vírgula e rejeita valores inválidos
+00:00 +3: Subscription custo mensal de uma subscrição anual
+00:00 +4: Subscription data passada avança para a próxima cobrança
+00:00 +5: Subscription toMap/fromMap preserva os dados
+00:00 +6: 31 de janeiro + 1 mês = último dia de fevereiro
+00:00 +7: All tests passed!
+==== flutter devices ==== 
+Found 3 connected devices:
+  Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.26200.9711]
+  Chrome (web)      • chrome  • web-javascript • Google Chrome 157.0.8103.38
+  Edge (web)        • edge    • web-javascript • Microsoft Edge 157.0.4341.42
+
+Run "flutter emulators" to list and start any available device emulators.
+
+If you expected another device to be detected, please run "flutter doctor" to diagnose potential issues. You may also try increasing the time to wait for connected devices with the "--device-timeout" flag. Visit https://flutter.dev/setup/ for troubleshooting tips.
+==== FIM_PREPARACAO ==== 
