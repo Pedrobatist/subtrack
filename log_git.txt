@@ -1,2 +1,0 @@
-Initialized empty Git repository in C:/Users/pmbf2/Documents/subtrack/.git/
-GIT_INIT_OK 

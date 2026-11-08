@@ -36,3 +36,6 @@ ios/Runner.xcworkspace/xcuserdata/
 .env
 google-services.json
 GoogleService-Info.plist
+
+# Registos dos scripts locais
+log_*.txt
